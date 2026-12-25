@@ -5,11 +5,21 @@ import ScrollAnimation from 'react-animate-on-scroll';
 import { FaStar, FaQuoteLeft } from "react-icons/fa";
 import Comentarios from '../../components/Comentarios/Comentarios';
 
-import daize from './img/quem-sou.png'; 
+import siteData from '../../data/site.json';
 import './SobreMim.css';
 
 function SobreMim() {
   const navigate = useNavigate();
+  const sobreMim = siteData?.sobreMim || {};
+  const pilares = Array.isArray(sobreMim.pilares) ? sobreMim.pilares : [];
+  const publicUrl = process.env.PUBLIC_URL || '';
+
+  const resolvePublicAsset = (path) => {
+    if (!path) return '';
+    if (/^https?:\/\//i.test(path)) return path;
+    const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+    return `${publicUrl}${normalizedPath}`;
+  };
 
   return (
     <section id="quem-sou-eu" className="quem-sou-section">
@@ -18,11 +28,12 @@ function SobreMim() {
         {/* PARTE 1: Apresentação e Introdução */}
         <Row className="justify-content-center text-center mb-5">
           <Col lg={10} xs={12}>
-                        
             <h1 className="quem-sou-apresentacao-principal">
-              Sou 
+              {sobreMim.tituloPrefixo || 'Sou'}{' '}
               <span className="nome-destaque-wrapper">
-                <span className="nome-destaque-dourado">Daize Lellys</span>
+                <span className="nome-destaque-dourado">
+                  {sobreMim.nomeDestaque || 'Daize Lellys'}
+                </span>
                 <svg className="sublinhado-curvo" viewBox="0 0 250 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M3 14C50 4 150 3 247 12" stroke="url(#dourado-glitter)" strokeWidth="5" strokeLinecap="round" />
                   <defs>
@@ -34,11 +45,19 @@ function SobreMim() {
                   </defs>
                 </svg>
               </span>
-              , professora de inglês, cantora e fundadora da <strong>Lellys Idiomas</strong>.
+              {sobreMim.tituloSufixo || ', professora de inglês, cantora e fundadora da '}
+              {sobreMim.marcaDestaque && <strong>{sobreMim.marcaDestaque}</strong>}
+              {sobreMim.tituloFinal || '.'}
             </h1>
 
             <p className="quem-sou-texto-intro">
-              Há mais de <strong>duas décadas</strong> caminho ao lado de adultos que decidiram dar uma <strong>nova chance ao inglês</strong>. Ao longo dessa trajetória, acompanhei milhares de alunos a descobrirem que a dificuldade nunca esteve na falta de talento, mas na forma como aprenderam. Quando o aprendizado faz sentido, a <strong>confiança aparece</strong> — e o idioma passa a fazer parte da vida.
+              {sobreMim.introAntes || ''}{' '}
+              {sobreMim.introDestaque1 && <strong>{sobreMim.introDestaque1}</strong>}{' '}
+              {sobreMim.introMeio1 || ''}{' '}
+              {sobreMim.introDestaque2 && <strong>{sobreMim.introDestaque2}</strong>}{' '}
+              {sobreMim.introMeio2 || ''}{' '}
+              {sobreMim.introDestaque3 && <strong>{sobreMim.introDestaque3}</strong>}{' '}
+              {sobreMim.introFinal || ''}
             </p>
           </Col>
         </Row>
@@ -49,52 +68,61 @@ function SobreMim() {
           {/* COLUNA ESQUERDA: FOTO */}
           <Col lg={5} md={5} className="text-center mb-4 mb-md-0 sticky-foto">
             <div className="quem-sou-imagem-wrapper">
-              <img src={daize} alt="Professora Daize Lellys - Fundadora da Lellys Idiomas" className="quem-sou-foto" />
+              {sobreMim.foto && (
+                <img
+                  src={resolvePublicAsset(sobreMim.foto)}
+                  alt={sobreMim.fotoAlt || 'Professora Daize Lellys - Fundadora da Lellys Idiomas'}
+                  className="quem-sou-foto"
+                />
+              )}
             </div>
           </Col>
 
           {/* COLUNA DIREITA: CONTEÚDO */}
           <Col lg={7} md={7}>
             <p className="quem-sou-texto">
-              Minha história com o inglês começou muito antes das salas de aula. Como cantora, aprendi desde cedo que uma língua vai <strong>muito além da gramática</strong>. Ela é <strong>música, cultura, histórias, emoções e conexões</strong> entre pessoas.
+              {sobreMim.paragrafo1Antes || ''}{' '}
+              {sobreMim.paragrafo1Destaque1 && <strong>{sobreMim.paragrafo1Destaque1}</strong>}{' '}
+              {sobreMim.paragrafo1Meio || ''}{' '}
+              {sobreMim.paragrafo1Destaque2 && <strong>{sobreMim.paragrafo1Destaque2}</strong>}{' '}
+              {sobreMim.paragrafo1Final || ''}
             </p>
 
             {/* TRANSIÇÃO E CITAÇÃO */}
             <p className="quem-sou-texto-sub">
-              Essa é, inclusive, uma das frases que mais repito aos meus alunos:
+              {sobreMim.citacaoIntro || ''}
             </p>
 
             <ScrollAnimation animateIn="fadeInUp" animateOnce={true}>
               <div className="quem-sou-citacao-card">
                 <FaQuoteLeft className="citacao-icone" />
                 <blockquote className="quem-sou-citacao">
-                  “Deixe o inglês fazer parte da sua vida.”
+                  {sobreMim.citacaoTexto || ''}
                 </blockquote>
               </div>
             </ScrollAnimation>
 
             {/* TEXTO FLUIDO (SEM CAIXA AMARELA) */}
             <p className="quem-sou-texto">
-              Por isso, minhas aulas não giram apenas em torno de regras ou listas de vocabulário. Elas são construídas para que o <strong>inglês seja vivido em situações reais</strong>, por meio de conversas, experiências, cultura, literatura, música e tudo aquilo que torna uma língua verdadeiramente viva.
+              {sobreMim.paragrafo2Antes || ''}{' '}
+              {sobreMim.paragrafo2Destaque && <strong>{sobreMim.paragrafo2Destaque}</strong>}{' '}
+              {sobreMim.paragrafo2Final || ''}
             </p>
 
             {/* CARDS BRANCOS LADO A LADO */}
             <div className="quem-sou-cards-grid">
-              <div className="pilar-card">
-                <span className="estrela-glitter">✦</span>
-                <div>
-                  <h4>Muito Além da Fluência</h4>
-                  <p>Aprender um idioma é conquistar <strong>liberdade para viajar, trabalhar e conhecer novas culturas</strong>.</p>
+              {pilares.map((pilar, index) => (
+                <div className="pilar-card" key={index}>
+                  <span className="estrela-glitter">✦</span>
+                  <div>
+                    <h4>{pilar?.titulo || ''}</h4>
+                    <p>
+                      {pilar?.textoAntes || ''}{' '}
+                      {pilar?.textoDestaque && <strong>{pilar.textoDestaque}</strong>}
+                    </p>
+                  </div>
                 </div>
-              </div>
-
-              <div className="pilar-card">
-                <span className="estrela-glitter">✦</span>
-                <div>
-                  <h4>Propósito Lellys Idiomas</h4>
-                  <p>Um espaço onde o aprendizado acontece com <strong>leveza, acolhimento e significado</strong>, respeitando o seu ritmo.</p>
-                </div>
-              </div>
+              ))}
             </div>
           </Col>
         </Row>
@@ -103,19 +131,29 @@ function SobreMim() {
         <Row className="justify-content-center text-center mt-4">
           <Col lg={10} xs={12}>
             <p className="quem-sou-texto">
-              Hoje continuo fazendo o que mais amo: ajudar pessoas a <strong>desenvolverem confiança</strong> para se comunicar em inglês e descobrirem que <strong>nunca é tarde para aprender</strong> quando o caminho faz sentido.
+              {sobreMim.finalAntes || ''}{' '}
+              {sobreMim.finalDestaque1 && <strong>{sobreMim.finalDestaque1}</strong>}{' '}
+              {sobreMim.finalMeio || ''}{' '}
+              {sobreMim.finalDestaque2 && <strong>{sobreMim.finalDestaque2}</strong>}{' '}
+              {sobreMim.finalDepois || ''}
             </p>
 
             <p className="quem-sou-boas-vindas">
-              Seja muito bem-vindo(a). Será um prazer caminhar com você nessa jornada.
+              {sobreMim.boasVindas || ''}
             </p>
 
-            <div className="div-button-center">
-              <button className="btn-principal-lellys" onClick={() => navigate('/sobre-mim')}>
-                Saiba mais sobre mim 
-                <span className="btn-icone-estrela"><FaStar size={16}/></span>
-              </button>
-            </div>
+            {sobreMim.botaoTexto && (
+              <div className="div-button-center">
+                <button
+                  type="button"
+                  className="btn-principal-lellys"
+                  onClick={() => navigate(sobreMim.botaoRota || '/sobre-mim')}
+                >
+                  {sobreMim.botaoTexto}
+                  <span className="btn-icone-estrela"><FaStar size={16}/></span>
+                </button>
+              </div>
+            )}
           </Col>
         </Row>
 

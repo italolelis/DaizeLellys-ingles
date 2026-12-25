@@ -1,20 +1,24 @@
 import React from 'react';
 import { FaStar } from 'react-icons/fa';
 
-import DaizeLellysDesktop from './Img/banner.png';
-import DaizeLellysMobile from './Img/banner-mobile.png';
+import siteData from '../../data/site.json';
 import './Carrossel.css';
 
 const Carrossel = () => {
+  const { carrossel } = siteData;
+
   return (
     <section className="carrossel-template" id="home">
       
       <div className="div-geral-carrossel">
         <picture>
-          <source media="(max-width: 800px)" srcSet={DaizeLellysMobile} />
+          <source 
+            media="(max-width: 800px)" 
+            srcSet={process.env.PUBLIC_URL + carrossel.bannerMobile} 
+          />
           <img 
-            src={DaizeLellysDesktop} 
-            alt="Banner Oficial Daize Lellys - Walk the Talk" 
+            src={process.env.PUBLIC_URL + carrossel.bannerDesktop} 
+            alt={carrossel.bannerAlt} 
             className="img-banner"
             fetchPriority="high"
             loading="eager"
@@ -24,12 +28,12 @@ const Carrossel = () => {
         {/* BOTÃO EXCLUSIVO PARA O MOBILE (APARECE SOBRE A FOTO LIMPA) */}
         <div className="mobile-banner-cta">
           <a 
-            href="https://api.whatsapp.com/send?phone=5583999220306&text=Quero+agendar+uma+aula+experimental%21" 
+            href={carrossel.linkWhatsappMobile} 
             target="_blank" 
             rel="noopener noreferrer"
             className="btn-principal-lellys"
           >
-            <span>Agendar Aula Experimental</span>
+            <span>{carrossel.textoBotaoMobile}</span>
             <span className="btn-icone-estrela">
               <FaStar size={11} />
             </span>
