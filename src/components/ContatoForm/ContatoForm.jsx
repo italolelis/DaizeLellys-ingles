@@ -1,8 +1,15 @@
 import React, { useState } from 'react';
 import { FaStar } from 'react-icons/fa6';
+import siteData from '../../data/site.json';
 import './ContatoForm.css';
 
 export default function ContatoForm({ titulo, subtitulo }) {
+  const contato = siteData?.contatoForm || {};
+
+  const tituloFinal = titulo || contato.tituloPadrao;
+  const subtituloFinal = subtitulo || contato.subtituloPadrao;
+  const telefone = contato.telefoneWhatsapp || '5583999220306';
+
   const [formData, setFormData] = useState({
     nome: '',
     email: '',
@@ -17,22 +24,22 @@ export default function ContatoForm({ titulo, subtitulo }) {
   const handleSubmit = (e) => {
     e.preventDefault();
     const textoWhatsapp = `Olá! Meu nome é *${formData.nome}* (${formData.email}).%0A%0A*Mensagem:* ${formData.mensagem}`;
-    const url = `https://api.whatsapp.com/send?phone=5583999220306&text=${textoWhatsapp}`;
+    const url = `https://whatsapp.com{telefone}&text=${textoWhatsapp}`;
     window.open(url, '_blank');
   };
 
   return (
     <section className="secao-contato-form">
       <div className="contato-form-container">
-        {titulo && <h2>{titulo}</h2>}
-        {subtitulo && <p className="subtitulo-contato">{subtitulo}</p>}
+        {tituloFinal && <h2>{tituloFinal}</h2>}
+        {subtituloFinal && <p className="subtitulo-contato">{subtituloFinal}</p>}
 
         <form onSubmit={handleSubmit} className="form-box">
           <div className="form-group-row">
             <input 
               type="text" 
               name="nome"
-              placeholder="Seu Nome *" 
+              placeholder={contato.placeholderNome || "Seu Nome *"} 
               required 
               value={formData.nome}
               onChange={handleChange}
@@ -40,7 +47,7 @@ export default function ContatoForm({ titulo, subtitulo }) {
             <input 
               type="email" 
               name="email"
-              placeholder="Seu E-mail *" 
+              placeholder={contato.placeholderEmail || "Seu E-mail *"} 
               required 
               value={formData.email}
               onChange={handleChange}
@@ -50,14 +57,14 @@ export default function ContatoForm({ titulo, subtitulo }) {
           <textarea 
             name="mensagem"
             rows="4" 
-            placeholder="Sua mensagem ou dúvida..." 
+            placeholder={contato.placeholderMensagem || "Sua mensagem ou dúvida..."} 
             required
             value={formData.mensagem}
             onChange={handleChange}
           ></textarea>
 
           <button type="submit" className="btn-principal-lellys">
-            <span>Enviar Mensagem</span>
+            <span>{contato.textoBotao || "Enviar Mensagem"}</span>
             <span className="btn-icone-estrela">
               <FaStar size={11} />
             </span>

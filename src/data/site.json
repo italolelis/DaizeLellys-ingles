@@ -1,0 +1,550 @@
+{
+  "carrossel": {
+    "bannerDesktop": "/images/banner.png",
+    "bannerMobile": "/images/banner-mobile.png",
+    "bannerAlt": "Banner Oficial Daize Lellys - Walk the Talk",
+    "textoBotaoMobile": "Agendar Aula Experimental",
+    "linkWhatsappMobile": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+agendar+uma+aula+experimental%21"
+  },
+  "comentarios": {
+    "tag": "HISTÓRIAS DE SUCESSO",
+    "titulo": "O Que Dizem Nossos Alunos",
+    "subtitulo": "Transformações reais de quem aprendeu a falar inglês na vida real.",
+    "lista": [
+      {
+        "image": "/images/grace.png",
+        "name": "Grace",
+        "state": "Fortaleza - CE",
+        "comment": "Faziam 30 anos que não estudava inglês e, com a metodologia da Bíblia, facilitou muito o meu aprendizado. Em cada aula aprendo um pouco e estou muito feliz com o resultado."
+      },
+      {
+        "image": "/images/joalisson.png",
+        "name": "Joalisson Douglas",
+        "state": "João Pessoa - PB",
+        "comment": "As aulas estão me ajudando muito a ganhar confiança para falar inglês. São dinâmicas e uma oportunidade fantástica de prática. Recomendo para todos!"
+      },
+      {
+        "image": "/images/ellenerica.png",
+        "name": "Ellen e Érica",
+        "state": "Fortaleza - CE",
+        "comment": "Excelente profissional, sempre nos motivando a aprender! Aulas super divertidas e dinâmicas, recomendamos muito. Nota 1000!"
+      },
+      {
+        "image": "/images/leonardo.png",
+        "name": "Leonardo",
+        "state": "Cabedelo - PB",
+        "comment": "Vejo em você uma teacher que ensina com amor. De uma forma simples e eficaz, você mostra que somos capazes. Quem tem uma teacher igual a você, ganhou na loteria!"
+      },
+      {
+        "image": "/images/flaviana.png",
+        "name": "Flaviana",
+        "state": "João Pessoa - PB",
+        "comment": "Aulas maravilhosas! Sinto-me livre na hora de falar inglês, amo a dinâmica e agradeço cada nível do meu aprendizado. Recomendo muito."
+      },
+      {
+        "image": "/images/walter.jpeg",
+        "name": "Walter Reinaldo",
+        "state": "João Pessoa - PB",
+        "comment": "My last experience in a classroom happened 50 years ago. Thankful for an amazing teacher in the teaching format applied and for her charisma."
+      },
+      {
+        "image": "/images/jaqueline.png",
+        "name": "Jaqueline",
+        "state": "Espírito Santo - ES",
+        "comment": "A cada aprendizado um encanto! Felicidade em poder melhorar a fluência em inglês a cada dia com aulas super descontraídas."
+      },
+      {
+        "image": "/images/netto.png",
+        "name": "José Netto",
+        "state": "Campina Grande - PB",
+        "comment": "O curso ajudou muito a melhorar minha fala, escrita e comunicação de forma natural. Vai me ajudar a realizar o sonho de estudar no exterior."
+      }
+    ]
+  },
+  "contatoForm": {
+    "tituloPadrao": "Fale Conosco",
+    "subtituloPadrao": "Envie sua dúvida ou mensagem diretamente para a Teacher Daize.",
+    "telefoneWhatsapp": "5583999220306",
+    "placeholderNome": "Seu Nome *",
+    "placeholderEmail": "Seu E-mail *",
+    "placeholderMensagem": "Sua mensagem ou dúvida...",
+    "textoBotao": "Enviar Mensagem"
+  },
+  "footer": {
+    "ilustracao": "/images/footer-img.png",
+    "ilustracaoAlt": "Ilustração Livros e Xícara",
+    "marca": {
+      "titulo": "Lellys",
+      "subtitulo": "IDIOMAS"
+    },
+    "slogans": [
+      {
+        "destaque": "MORE THAN ENGLISH.",
+        "complemento": "A FULLER LIFE."
+      },
+      {
+        "destaque": "MAIS QUE INGLÊS.",
+        "complemento": "UMA VIDA MAIS COMPLETA."
+      }
+    ],
+    "textoManuscritoLinha1": "More than English",
+    "textoManuscritoLinha2": "A fuller life",
+    "tituloRedes": "Me siga nas redes sociais:",
+    "redes": {
+      "instagram": "https://www.instagram.com/inglescomdaize",
+      "youtube": "https://www.youtube.com/DaizeLellyssuaprofessoraforadacaixa",
+      "tiktok": "https://www.tiktok.com/@daizelellys_ingles",
+      "facebook": "https://www.facebook.com/daizelellys"
+    },
+    "copyright": "© Twins development 2026"
+  },
+  "header": {
+    "logo": "/images/daize-logo.png",
+    "logoAlt": "Daize Lellys",
+    "menu": [
+      { "label": "HOME", "rota": "/" },
+      { "label": "QUEM SOU", "rota": "/sobre-mim" },
+      { "label": "WALK THE TALK", "rota": "/walk-the-talk" },
+      { "label": "PORTUGUÊS PARA ESTRANGEIROS", "rota": "/portugues-estrangeiros" },
+      { "label": "PLANOS", "rota": "/valores" },
+      { "label": "CONTATO", "rota": "/contato" }
+    ],
+    "cta": {
+      "texto": "Agendar Aula",
+      "linkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+agendar+uma+aula+experimental%21"
+    }
+  },
+  "portuguesEstrangeiro": {
+    "tituloImagem": "/images/brasil-cores-da-vida.png",
+    "tituloImagemAlt": "Brasil: Cores da Vida",
+    "subtitulo": "Portuguese for Foreigners",
+    "descricaoAntes": "Experience cultural immersion, achieve fluency, and discover the",
+    "descricaoDestaque": "true essence of Brazil",
+    "descricaoDepois": ", beyond the pages of a book.",
+    "caracteristicas": [
+      {
+        "imagem": "/images/calendario.png",
+        "titulo": "Flexible Lessons",
+        "subtexto1": "Horários Flexíveis",
+        "subtexto2": "Flexible scheduling"
+      },
+      {
+        "imagem": "/images/aulaonline.png",
+        "titulo": "Online & Live",
+        "subtexto1": "Aulas Online e Ao Vivo",
+        "subtexto2": "100% Online & Live Sessions"
+      },
+      {
+        "imagem": "/images/cultura-brasileira.png",
+        "titulo": "Cultural Immersion",
+        "subtexto1": "Muita Cultura Brasileira",
+        "subtexto2": "Rich Brazilian Culture"
+      }
+    ],
+    "ctaTexto": "Schedule a trial lesson",
+    "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+aprender+portugu%C3%AAs%21"
+  },
+
+  "sobreMim": {
+    "tituloPrefixo": "Sou",
+    "nomeDestaque": "Daize Lellys",
+    "tituloSufixo": ", professora de inglês, cantora e fundadora da ",
+    "marcaDestaque": "Lellys Idiomas",
+    "tituloFinal": ".",
+    "introAntes": "Há mais de",
+    "introDestaque1": "duas décadas",
+    "introMeio1": "caminho ao lado de adultos que decidiram dar uma",
+    "introDestaque2": "nova chance ao inglês",
+    "introMeio2": ". Ao longo dessa trajetória, acompanhei milhares de alunos a descobrirem que a dificuldade nunca esteve na falta de talento, mas na forma como aprenderam. Quando o aprendizado faz sentido, a",
+    "introDestaque3": "confiança aparece",
+    "introFinal": " — e o idioma passa a fazer parte da vida.",
+    "foto": "/images/quem-sou.png",
+    "fotoAlt": "Professora Daize Lellys - Fundadora da Lellys Idiomas",
+    "paragrafo1Antes": "Minha história com o inglês começou muito antes das salas de aula. Como cantora, aprendi desde cedo que uma língua vai",
+    "paragrafo1Destaque1": "muito além da gramática",
+    "paragrafo1Meio": ". Ela é",
+    "paragrafo1Destaque2": "música, cultura, histórias, emoções e conexões",
+    "paragrafo1Final": " entre pessoas.",
+    "citacaoIntro": "Essa é, inclusive, uma das frases que mais repito aos meus alunos:",
+    "citacaoTexto": "“Deixe o inglês fazer parte da sua vida.”",
+    "paragrafo2Antes": "Por isso, minhas aulas não giram apenas em torno de regras ou listas de vocabulário. Elas são construídas para que o",
+    "paragrafo2Destaque": "inglês seja vivido em situações reais",
+    "paragrafo2Final": ", por meio de conversas, experiências, cultura, literatura, música e tudo aquilo que torna uma língua verdadeiramente viva.",
+    "pilares": [
+      {
+        "titulo": "Muito Além da Fluência",
+        "textoAntes": "Aprender um idioma é conquistar",
+        "textoDestaque": "liberdade para viajar, trabalhar e conhecer novas culturas."
+      },
+      {
+        "titulo": "Propósito Lellys Idiomas",
+        "textoAntes": "Um espaço onde o aprendizado acontece com",
+        "textoDestaque": "leveza, acolhimento e significado, respeitando o seu ritmo."
+      }
+    ],
+    "finalAntes": "Hoje continuo fazendo o que mais amo: ajudar pessoas a",
+    "finalDestaque1": "desenvolverem confiança",
+    "finalMeio": " para se comunicar em inglês e descobrirem que",
+    "finalDestaque2": "nunca é tarde para aprender",
+    "finalDepois": " quando o caminho faz sentido.",
+    "boasVindas": "Seja muito bem-vindo(a). Será um prazer caminhar com você nessa jornada.",
+    "botaoTexto": "Saiba mais sobre mim",
+    "botaoRota": "/sobre-mim"
+  },
+  "walktheTalk": {
+    "imagemRealLife": "/images/english-for-real-life.png",
+    "imagemRealLifeAlt": "English for Real Life",
+    "titulo": "Inglês para a vida real, não só para livros.",
+    "subtituloPrefixo": "Sobre o Método WALK",
+    "subtituloDestaque": "the",
+    "subtituloSufixo": "TALK",
+    "cursos": [
+      {
+        "id": 1,
+        "image": "/images/comunicacao.png",
+        "title": "Comunicação desde o 1° dia",
+        "text": "Foco em usar o inglês imediatamente no seu dia a dia."
+      },
+      {
+        "id": 2,
+        "image": "/images/aprendizagem.png",
+        "title": "Aprendizagem contextualizada",
+        "text": "Vocabulário e gramática aplicados em situações reais."
+      },
+      {
+        "id": 3,
+        "image": "/images/chuncks.png",
+        "title": "Chunks de linguagem",
+        "text": "Expressões naturais para uma fluidez espontânea e sem trava."
+      },
+      {
+        "id": 4,
+        "image": "/images/confianca.png",
+        "title": "Confiança antes da perfeição",
+        "text": "Ambiente seguro e acolhedor para praticar e errar sem medo."
+      },
+      {
+        "id": 5,
+        "image": "/images/cultura.png",
+        "title": "Cultura e significado",
+        "text": "Desenvolvimento do pensamento crítico, cultura e conexão humana."
+      },
+      {
+        "id": 6,
+        "image": "/images/portugues.png",
+        "title": "Português para estrangeiros",
+        "text": "Aulas personalizadas de adaptação linguística e cultural no Brasil."
+      }
+    ],
+    "ctaTexto": "Comece sua jornada agora",
+    "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+come%C3%A7ar+minha+jornada%21"
+  },
+  "youtube": {
+    "selo": "Canal Oficial",
+    "titulo": "Últimas do Meu Canal",
+    "subtituloAntes": "Aulas práticas, dicas de fluência e estratégias do método",
+    "subtituloDestaque": "Walk the Talk",
+    "subtituloDepois": "para transformar o seu aprendizado.",
+    "textoAssistir": "Assistir agora",
+    "textoReproduzindo": "Reproduzindo",
+    "textoAmpliar": "Ampliar",
+    "ctaTexto": "Acesse meu canal para mais vídeos",
+    "ctaUrl": "https://www.youtube.com/@DaizeLellys",
+    "videos": [
+      {
+        "id": "LfaR1b6Gqiw",
+        "title": "Leia esses livros e evolua seu inglês em pouco tempo!",
+        "subtitle": "Recomendações e técnicas de leitura guiada",
+        "duration": "12:45"
+      },
+      {
+        "id": "tzSFM0QHlK0",
+        "title": "20 minutos para mudar sua fluência em inglês",
+        "subtitle": "Persistência e rotina prática de estudos",
+        "duration": "18:20"
+      },
+      {
+        "id": "2ydcpSy4f2A",
+        "title": "Sem desculpas: aprenda inglês em apenas 20 minutos por dia",
+        "subtitle": "Como vencer os bloqueios de aprendizado",
+        "duration": "15:10"
+      }
+    ]
+  },
+  "portuguesPage": {
+    "tituloImagem": "/images/brasil-cores-da-vida.png",
+    "tituloImagemAlt": "Brasil: Cores da Vida",
+    "subtitulo": "Portuguese for Foreigners",
+    "heroLeadAntes": "Experience cultural immersion, achieve fluency, and discover the",
+    "heroLeadDestaque": " true essence of Brazil",
+    "heroLeadDepois": ", beyond the pages of a book.",
+    "metodologiaTitulo": "How the Learning Journey Works",
+    "steps": [
+      {
+        "key": "step1",
+        "numero": 1,
+        "tabLabel": "Needs Assessment",
+        "icone": "comments",
+        "titulo": "Diagnostic Consultation",
+        "descricao": "We analyze your current proficiency, professional goals, and daily routine in Brazil to build a custom study roadmap."
+      },
+      {
+        "key": "step2",
+        "numero": 2,
+        "tabLabel": "Tailored Material",
+        "icone": "book",
+        "titulo": "Personalized Curriculum",
+        "descricao": "Exclusive materials focusing on real-world situations, business etiquette, cultural nuances, or academic goals."
+      },
+      {
+        "key": "step3",
+        "numero": 3,
+        "tabLabel": "Active Immersion",
+        "icone": "globe",
+        "titulo": "Live Conversation & Culture",
+        "descricao": "Dynamic 1-on-1 sessions designed to build speaking confidence, refine pronunciation, and master natural expressions."
+      }
+    ],
+    "ctaTexto": "Schedule a trial lesson",
+    "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+aprender+portugu%C3%AAs%21",
+    "programasTag": "Tailored Programs",
+    "programasTitulo": "Who is this course for?",
+    "programs": [
+      {
+        "icone": "briefcase",
+        "titulo": "Executives & Expats",
+        "descricao": "Tailored for professionals relocating to Brazil or conducting business with Brazilian companies. Focus on business etiquette, negotiations, and corporate communication.",
+        "checklist": [
+          "Corporate Vocabulary",
+          "Cultural Business Norms"
+        ]
+      },
+      {
+        "icone": "passport",
+        "titulo": "Travelers & Immersion",
+        "descricao": "Ideal for those who love Brazilian culture, travel, or living in Brazil. Practical conversation skills for daily interactions, gastronomy, music, and social life.",
+        "checklist": [
+          "Real-life Situations",
+          "Accent & Pronunciation"
+        ]
+      },
+      {
+        "icone": "graduation",
+        "titulo": "CELPE-Bras Prep",
+        "descricao": "Focused preparation for the official Certificate of Proficiency in Portuguese for Foreigners, required for academic and professional validation in Brazil.",
+        "checklist": [
+          "Exam Strategies",
+          "Oral & Written Practice"
+        ]
+      }
+    ]
+  },
+  "sobrePage": {
+    "foto": "/images/sobre-mim.png",
+    "fotoAlt": "Daize Lellys",
+    "badgeAnos": "+20 Anos",
+    "badgeTexto": "de Experiência",
+    "tag": "Quem Sou Eu",
+    "nome": "Daize Lellys",
+    "cargo": "Coordenadora do Programa de Inglês",
+    "descricao": "Como Coordenadora Pedagógica do Programa de Inglês, acompanho e avalio continuamente o processo de ensino-aprendizagem e o desempenho dos alunos. Asseguro a capacitação contínua de professores com os mais recentes referenciais teóricos e metodologias de ensino global.",
+    "tituloTrajetoria": "Trajetória e Qualificações",
+    "qualificacoes": [
+      {
+        "icone": "graduation",
+        "titulo": "Formação Acadêmica",
+        "descricao": "Graduada em Letras pela UTP (Universidade Tuiuti do Paraná), especialista em Educação Global pela UNIFUTURO, pós-graduada em Liderança Avançada no Haggai International Institute (Hawaii, EUA) e mestranda em Educação na FCU (Florida Christian University, EUA)."
+      },
+      {
+        "icone": "teacher",
+        "titulo": "Professora de Inglês",
+        "descricao": "Professora Universitária (graduação, pós-graduação e extensão) lecionando na área de Idiomas. Ampla experiência com ensino presencial e aulas online interativas, conectando alunos a diferentes culturas e realidades ao redor do mundo."
+      },
+      {
+        "icone": "book",
+        "titulo": "ESL Training Services — EUA",
+        "descricao": "Formação e treinamento especializado no Método Inglês através da Bíblia, idealizado por Glenda Reece na Carolina do Norte, EUA."
+      },
+      {
+        "icone": "globe",
+        "titulo": "Diretora de Intercâmbio & International Office",
+        "descricao": "Gestão administrativa do International Office, atuando como facilitadora em processos de intercâmbio acadêmico e promovendo diretrizes para uma formação educacional verdadeiramente global."
+      }
+    ]
+  },
+  "contatoPage": {
+    "titulo": "LET'S TALK! / VAMOS CONVERSAR!",
+    "subtitulo": "Tem dúvidas sobre os planos, metodologia ou quer agendar uma aula experimental? Entre em contacto!",
+    "tituloCanais": "Canais de Atendimento",
+    "subtituloCanais": "Escolha o canal que preferir ou envie uma mensagem no formulário.",
+    "telefoneWhatsapp": "5583999220306",
+    "whatsappExibicao": "+55 (83) 99922-0306",
+    "whatsappMensagemPadrao": "Olá! Gostaria de saber mais sobre as aulas.",
+    "whatsappLink": "https://api.whatsapp.com/send?phone=5583999220306&text=Ol%C3%A1%21+Gostaria+de+saber+mais+sobre+as+aulas.",
+    "labelWhatsapp": "WhatsApp",
+    "email": "daize.lellys@gmail.com",
+    "labelEmail": "E-mail",
+    "instagramUrl": "https://www.instagram.com/inglescomdaize",
+    "instagramHandle": "@inglescomdaize",
+    "labelInstagram": "Instagram",
+    "labelFormato": "Formato das Aulas",
+    "formatoValor": "100% Online • Ao Vivo",
+    "tituloFormulario": "Envie uma Mensagem",
+    "labelNome": "Seu Nome *",
+    "placeholderNome": "Ex: Maria Silva",
+    "labelEmailCampo": "Seu E-mail *",
+    "placeholderEmail": "Ex: maria@email.com",
+    "labelAssunto": "Assunto",
+    "assuntos": [
+      "Aula Experimental",
+      "Plano Individual",
+      "Plano Dupla",
+      "Plano Grupo",
+      "Outras Dúvidas"
+    ],
+    "labelMensagem": "Sua Mensagem *",
+    "placeholderMensagem": "Como posso te ajudar hoje?",
+    "textoBotao": "Enviar via WhatsApp"
+  },
+  "valores": {
+    "topFrase": "LEARN • USE • LIVE",
+    "logoParte1": "Walk",
+    "logoMeio": "the",
+    "logoParte2": "Talk",
+    "faixaIngles": "ENGLISH FOR REAL LIFE",
+    "heroDescricaoLinha1": "A practical, hands-on method",
+    "heroDescricaoAntesDestaque": "to help you use English",
+    "heroDescricaoDestaque": "in real life,",
+    "heroDescricaoLinha2Fim": "every day!",
+    "heroImagem": "/images/coffee-english.jpeg",
+    "heroImagemAlt": "Coffee and English studies",
+    "tituloPlanos": "CHOOSE THE IDEAL PLAN FOR YOU",
+    "planos": [
+      {
+        "tipo": "INDIVIDUAL",
+        "titulo": "Premium",
+        "destaque": true,
+        "badge": "MOST POPULAR",
+        "descricaoPt": "TOTALMENTE PERSONALIZADO",
+        "descricaoEn": "FULLY PERSONALIZED",
+        "precoDolar": "US$ 97",
+        "periodoDolar": "/ month",
+        "precoReal": "R$ 487",
+        "periodoReal": "/mês",
+        "equivalenteDolar": "US$ 24.25",
+        "equivalenteReal": "R$ 121,75",
+        "frequenciaNota": "(1x por semana / once a week)",
+        "icone": "individual",
+        "beneficios": [
+          "Exclusive attention / Atenção exclusiva",
+          "Focus on your goals / Foco nos seus objetivos"
+        ]
+      },
+      {
+        "tipo": "DUPLA",
+        "titulo": "Premium",
+        "destaque": false,
+        "badge": "",
+        "descricaoPt": "PERSONALIZADO E COMPARTILHADO",
+        "descricaoEn": "PERSONALIZED AND SHARED",
+        "precoDolar": "US$ 64",
+        "periodoDolar": "/ month",
+        "precoReal": "R$ 327",
+        "periodoReal": "/mês",
+        "equivalenteDolar": "US$ 16",
+        "equivalenteReal": "R$ 81,75",
+        "frequenciaNota": "(1x por semana / once a week)",
+        "icone": "dupla",
+        "beneficios": [
+          "Learn together / Aprenda junto com",
+          "More interaction / Mais interação",
+          "Evolve faster / Evoluam mais rápido"
+        ]
+      },
+      {
+        "tipo": "GRUPO",
+        "titulo": "Dinâmica Coletiva",
+        "destaque": false,
+        "badge": "",
+        "descricaoPt": "APRENDIZADO EM COMUNIDADE",
+        "descricaoEn": "LEARNING IN COMMUNITY",
+        "precoDolar": "US$ 47",
+        "periodoDolar": "/ month",
+        "precoReal": "R$ 227",
+        "periodoReal": "/mês",
+        "equivalenteDolar": "US$ 11,75",
+        "equivalenteReal": "R$ 56,75",
+        "frequenciaNota": "(1x por semana / once a week)",
+        "icone": "grupo",
+        "beneficios": [
+          "More interaction / Mais interação",
+          "Practice in real situations / Trocas reais e prática"
+        ]
+      }
+    ],
+    "diferenciais": [
+      { "icone": "calendar", "titulo": "LIVE CLASSES", "subtitulo": "1x per week" },
+      { "icone": "comments", "titulo": "FOCUS ON\nCONVERSATION", "subtitulo": "" },
+      { "icone": "running", "titulo": "PRACTICE FROM\nTHE START", "subtitulo": "" },
+      { "icone": "heart", "titulo": "FOR REAL LIFE\nUSE", "subtitulo": "" },
+      { "icone": "file", "titulo": "MATERIALS\n& REMINDERS", "subtitulo": "" }
+    ],
+    "ctaFrase": "See you in class!",
+    "ctaBotaoTexto": "I Want to Start / Quero Começar",
+    "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=I+want+to+start+my+journey%21"
+  },
+  "walkTheTalkPage": {
+    "badgeTexto": "Nossa Jornada",
+    "tituloPrefixo": "Como nasceu o ",
+    "tituloDestaque": "Walk the Talk",
+    "imagem": "/images/walk-the-talk.png",
+    "imagemAlt": "Metodologia Walk the Talk",
+    "tabs": [
+      {
+        "key": "origem",
+        "label": "01. O Desafio",
+        "textoAntes": "Durante anos, observei alunos que decoravam regras e listas de palavras, mas",
+        "textoDestaque": "continuavam travando na hora de se comunicar na vida real.",
+        "textoDepois": "Foi dessa inquietação que comecei a buscar algo diferente."
+      },
+      {
+        "key": "insight",
+        "label": "02. A Descoberta",
+        "textoAntes": "Passei a utilizar textos autênticos — incluindo textos bíblicos, por sua enorme influência histórica e cultural na formação da língua inglesa — como uma",
+        "textoDestaque": "fonte rica de vocabulário e reflexão humana profunda.",
+        "textoDepois": ""
+      },
+      {
+        "key": "filosofia",
+        "label": "03. A Filosofia",
+        "textoAntes": "O nome",
+        "textoDestaque": "Walk the Talk",
+        "textoDepois": "significa colocar em prática aquilo que se diz. Hoje, somos uma metodologia focada em ajudar adultos a desenvolverem confiança através de situações reais."
+      }
+    ],
+    "heroCtaTexto": "Agendar Aula Experimental",
+    "heroCtaLink": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+saber+mais+sobre+a+metodologia+Walk+the+Talk%21",
+    "pilaresTitulo": "Os 3 Pilares em Ação",
+    "pilares": [
+      {
+        "icone": "lightbulb",
+        "titulo": "Inquietação & Inovação",
+        "descricao": "Superamos a memorização passiva de gramática para focar na aplicação real da comunicação."
+      },
+      {
+        "icone": "book",
+        "titulo": "Textos Autênticos",
+        "descricao": "Conteúdos de alto valor cultural e histórico que estimulam reflexões significativas."
+      },
+      {
+        "icone": "comments",
+        "titulo": "Confiança Real",
+        "descricao": "Desenvolvimento da autonomia para que você fale sem medo e com fluência natural."
+      }
+    ],
+    "ctaFinalTitulo": "Pronto para dar o próximo passo na sua fluência?",
+    "ctaFinalDescricao": "Fale diretamente comigo e tire todas as suas dúvidas pelo WhatsApp.",
+    "ctaFinalTexto": "Quero Começar Agora",
+    "ctaFinalLink": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+come%C3%A7ar+minha+jornada+com+o+Walk+the+Talk%21"
+  }
+}
